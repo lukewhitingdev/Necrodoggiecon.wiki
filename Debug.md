@@ -1,4 +1,4 @@
-# Debug Console
+# Console
 The debug console will pop up on application load. <br>
 To output a **MESSAGE** to the console you can call: `Debug::Log("Message");` <br>
 To output an **ERROR** to the console you can call: `Debug::LogError("ErrorMessage");` <br>
