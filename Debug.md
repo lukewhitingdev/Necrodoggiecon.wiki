@@ -5,4 +5,7 @@ To output an **ERROR** to the console you can call: `Debug::LogError("ErrorMessa
 To output a **HRESULT** to the console you can call: `Debug::LogHResult("Message", hr);` <br>
 It also supports **arguments** like printf: `Debug::Log("Formatted %s", "Message");`
 
+<br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
 # Test Next
