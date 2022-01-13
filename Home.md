@@ -1,4 +1,4 @@
-Welcome to the Group-3-Game wiki!
+Welcome to the Stigma studios wiki!
 
 # Wiki Standards
 
