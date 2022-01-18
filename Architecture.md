@@ -89,3 +89,23 @@ void CSpriteComponent::Draw(ID3D11DeviceContext* context)
 	context->DrawIndexed(6, 0, 0);
 }
 ```
+
+## AddComponent
+### Description
+Adds a component of type specified to an entity.
+
+### Examples
+```c++
+CEntity* entity = Engine::CreateEntity();
+entity->AddComponent<CComponent>();
+```
+
+## RemoveComponent
+### Description
+Removes a component from an entity.
+
+### Examples
+```c++
+CEntity* entity = Engine::CreateEntity();
+entity->AddComponent<CComponent>();
+```
