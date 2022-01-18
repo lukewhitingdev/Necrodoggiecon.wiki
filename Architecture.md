@@ -4,8 +4,8 @@ Top level engine class that has basic functions for interface with the game.
 
 ## Entities
 
-## Create Entity
-### Description
+### Create Entity
+#### Description
 Creates a entity to be updated in the engine. Can be created with any class that inherits from the CEntity base class.
 ### Example
 ```c++
