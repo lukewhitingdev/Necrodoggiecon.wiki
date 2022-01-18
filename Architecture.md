@@ -19,6 +19,7 @@ Destroys an entity that is present in the engine.
 ```c++
 Engine::DestroyEntity(entity);
 ```
+<br> <br>
 # CEntity
 ### Description
 Entities exist within the world as they have a world position. They can also be occupied by CComponents which can have varied functionality depending on the component.
