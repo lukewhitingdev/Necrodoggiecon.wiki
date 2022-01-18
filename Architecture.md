@@ -107,5 +107,6 @@ Removes a component from an entity.
 ### Examples
 ```c++
 CEntity* entity = Engine::CreateEntity();
-entity->AddComponent<CComponent>();
+CComponent* component = entity->AddComponent<CComponent>();
+entity->RemoveComponent(component);
 ```
