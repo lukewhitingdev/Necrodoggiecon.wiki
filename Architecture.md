@@ -19,6 +19,7 @@ Destroys an entity that is present in the engine.
 ```c++
 Engine::DestroyEntity(entity);
 ```
+
 <br> <br>
 # CEntity
 ### Description
