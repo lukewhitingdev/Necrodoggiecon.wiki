@@ -7,15 +7,15 @@ Top level engine class that has basic functions for interface with the game.
 ### Create Entity
 #### Description
 Creates a entity to be updated in the engine. Can be created with any class that inherits from the CEntity base class.
-### Example
+#### Example
 ```c++
 EntityClass* entity = Engine::CreateEntity<EntityClass>();
 ```
 
-## Destroy Entity
-### Description
+### Destroy Entity
+#### Description
 Destroys an entity that is present in the engine.
-### Example
+#### Example
 ```c++
 Engine::DestroyEntity(entity);
 ```
