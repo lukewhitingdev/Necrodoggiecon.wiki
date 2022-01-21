@@ -1,3 +1,7 @@
+# Possible FMOD Errors
+## FMOD.dll is not found.
+To fix this copy the FMOD.dll library file from Dependencies/FMOD/lib/x64/ into the Executable Directory. This will be at SOLUTIONDIR/x64/Debug(or Release)/
+
 # Load Audio
 ### Description
 Loads audio from a directory supplied in the arguments. Can also specify whether the audio should loop in the arguments aswell. <br>
