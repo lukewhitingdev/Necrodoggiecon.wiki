@@ -1,12 +1,12 @@
 # CSpriteComponent
 
-#### Description
+## Description
 Creates a render sprite of a specific texture with functionality for sampling sprite-sheets and texture tiling.
 
-#### Include
+## Include
 #include "CSpriteComponent.h"
 
-#### Example
+## Example
 ```c++
 CSpriteComponent* sprite = AddComponent<CSpriteComponent>();
 sprite->LoadTexture("Resources\\cursorSS.dds");
@@ -39,12 +39,12 @@ Set automatically on texture load.
 
 # CTextRenderComponent
 
-#### Description
+## Description
 
-#### Include
+## Include
 #include "CTextRenderComponent.h"
 
-#### Example
+## Example
 ```c++
 CTextRenderComponent* text = AddComponent<CTextRenderComponent>();
 text->justification = TextJustification::Center;
