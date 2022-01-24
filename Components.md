@@ -15,7 +15,7 @@ sprite->SetSpriteSize(XMUINT2(64, 64));
 sprite->ui = true;
 ```
 
-## LoadTexture()
+## LoadTexture
 ### Description
 Loads the texture from a file. MUST use the .dds file type.
 
@@ -24,7 +24,7 @@ Loads the texture from a file. MUST use the .dds file type.
 sprite->LoadTexture("Resources\\cursorSS.dds");
 ```
 
-## SetRenderRect()
+## SetRenderRect
 ### Description
 Used to resize the portion of the texture you want to display on the sprite in pixels.<br>
 Use to set the size of a selection of a sprite sheet.
@@ -34,7 +34,7 @@ Use to set the size of a selection of a sprite sheet.
 sprite->SetRenderRect(XMUINT2(16, 16));
 ```
 
-## SetTextureOffset()
+## SetTextureOffset
 ### Description
 The offset in pixels of where the sprite should start rendering in the texture.<br>
 Use this for selecting a section of a sprite sheet.<br>
@@ -45,7 +45,7 @@ By default set to 0,0.
 sprite->SetTextureOffset(XMFLOAT2(16, 32));
 ```
 
-## SetSpriteSize()
+## SetSpriteSize
 ### Description
 The size of the ingame sprite in pixels.<br>
 Set automatically on texture load.
@@ -55,7 +55,7 @@ Set automatically on texture load.
 sprite->SetSpriteSize(XMUINT2(64, 64));
 ```
 
-## SetTint()
+## SetTint
 ### Description
 Tints the sprite away from it's original color.<br>
 Positive values adds color to the image.<br>
@@ -83,7 +83,7 @@ text->ui = true;
 text->SetText("Text");
 ```
 
-## SetFont()
+## SetFont
 ### Description
 Loads the font sprite-sheet from the filepath.
 
@@ -92,7 +92,7 @@ Loads the font sprite-sheet from the filepath.
 text->LoadTexture("Resources\\font.dds");
 ```
 
-## SetText()
+## SetText
 ### Description
 Sets the text to be displayed.
 
@@ -101,7 +101,7 @@ Sets the text to be displayed.
 text->SetText("This is text.");
 ```
 
-## SetReserveCount()
+## SetReserveCount
 ### Description
 Sets the minimum amount of sprites (characters) to be loaded in memory at any time.<br>
 Lower values will use less memory but will require extra sprites to be created if number of characters to display exceeds the reserve.
@@ -111,7 +111,7 @@ Lower values will use less memory but will require extra sprites to be created i
 text->SetReserveCount(24);
 ```
 
-## SetTextJustification()
+## SetTextJustification
 ### Description
 Sets how the text will justified to the center of the component.<br>
 Just look at justification in MS Word.
