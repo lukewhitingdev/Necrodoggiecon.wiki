@@ -36,3 +36,19 @@ Set automatically on texture load.
 
 ## SetTint(...)
 ### Description
+
+# CTextRenderComponent
+
+### Description
+
+### Include
+#include "CTextRenderComponent.h"
+
+### Example
+```c++
+CTextRenderComponent* text = AddComponent<CTextRenderComponent>();
+text->justification = TextJustification::Center;
+text->SetPosition(0, -48, 0);
+text->ui = true;
+text->SetText("Text");
+```
