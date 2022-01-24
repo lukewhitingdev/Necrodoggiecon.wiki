@@ -63,7 +63,7 @@ Negative values subtract color from the sprite.
 
 ### Example
 ```c++
-sprite->SetTint(XMFLOAT4(1,0,1,1));
+sprite->SetTint(XMFLOAT4(1, 0, 1, 1));
 ```
 
 # CTextRenderComponent
@@ -81,4 +81,32 @@ text->justification = TextJustification::Center;
 text->SetPosition(0, -48, 0);
 text->ui = true;
 text->SetText("Text");
+```
+
+## SetFont()
+### Description
+Loads the font sprite-sheet from the filepath.
+
+### Example
+```c++
+text->LoadTexture("Resources\\font.dds");
+```
+
+## SetText()
+### Description
+Sets the text to be displayed.
+
+### Example
+```c++
+text->SetText("This is text.");
+```
+
+## SetReserveCount()
+### Description
+Sets the minimum amount of sprites (characters) to be loaded in memory at any time.<br>
+Lower values will use less memory but will require extra sprites to be created if number of characters to display exceeds the reserve.
+
+### Example
+```c++
+text->SetReserveCount(24);
 ```
