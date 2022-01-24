@@ -69,6 +69,7 @@ sprite->SetTint(XMFLOAT4(1,0,1,1));
 # CTextRenderComponent
 
 ## Description
+Loads a sprite-sheet for the font and uses a vector of sprites to sample and display given text.
 
 ## Include
 #include "CTextRenderComponent.h"
