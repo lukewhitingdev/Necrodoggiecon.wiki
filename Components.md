@@ -55,7 +55,7 @@ Set automatically on texture load.
 sprite->SetSpriteSize(XMUINT2(64, 64));
 ```
 
-## SetTint(...)
+## SetTint()
 ### Description
 Tints the sprite away from it's original color.<br>
 Positive values adds color to the image.<br>
