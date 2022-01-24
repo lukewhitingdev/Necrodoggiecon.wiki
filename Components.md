@@ -110,3 +110,13 @@ Lower values will use less memory but will require extra sprites to be created i
 ```c++
 text->SetReserveCount(24);
 ```
+
+## SetTextJustification()
+### Description
+Sets how the text will justified to the center of the component.<br>
+Just look at justification in MS Word.
+
+### Example
+```c++
+text->SetTextJustification(TextJustification::Center);
+```
