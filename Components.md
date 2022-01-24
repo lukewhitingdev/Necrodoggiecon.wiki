@@ -23,3 +23,16 @@ Loads the texture from a file. MUST use the .dds file type.
 Used to resize the portion of the texture you want to display on the sprite in pixels.<br>
 Use to set the size of a selection of a sprite sheet.
 
+## SetTextureOffset(...)
+### Description
+The offset in pixels of where the sprite should start rendering in the texture.<br>
+Use this for selecting a section of a sprite sheet.<br>
+By default set to 0,0.
+
+## SetSpriteSize(...)
+### Description
+The size of the ingame sprite in pixels.<br>
+Set automatically on texture load.
+
+## SetTint(...)
+### Description
