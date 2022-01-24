@@ -68,11 +68,31 @@ class CSpriteComponent : public CComponent {}
 ```c++
 
 // (Inside base class)
-virtual void Draw(struct ID3D11DeviceContext* context) = 0;
+virtual void Draw(struct ID3D11DeviceContext* context, const XMFLOAT4X4& parentMat, ConstantBuffer cb, ID3D11Buffer* constantBuffer) = 0;
 
 // (Inside child class)
-void CSpriteComponent::Draw(ID3D11DeviceContext* context)
+void CSpriteComponent::Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& parentMat, ConstantBuffer cb, ID3D11Buffer* constantBuffer)
 {
+	if (texture == nullptr || !texture->loaded)	//change to texture valid check
+	{
+		Debug::LogError("Texture not loaded for CSpriteComponent.");
+		return;
+	}
+
+	XMFLOAT4X4 compWorld = GetTransform();
+	XMMATRIX mGO2 = XMLoadFloat4x4(&compWorld) * XMLoadFloat4x4(&parentMat);
+
+	cb.mWorld = XMMatrixTranspose(mGO2);
+	cb.vOutputColor = XMFLOAT4(1, 0, 1, 1);
+
+	if (ui)
+	{
+		cb.mView = XMMatrixIdentity();
+		cb.mProjection = XMMatrixTranspose(Engine::projMatrixUI);
+	}
+
+	Engine::deviceContext->UpdateSubresource(constantBuffer, 0, nullptr, &cb, 0, 0);
+
 	// Set vertex buffer
 	UINT stride = sizeof(SimpleVertex);
 	UINT offset = 0;
@@ -81,11 +101,11 @@ void CSpriteComponent::Draw(ID3D11DeviceContext* context)
 	// Set index buffer
 	Engine::deviceContext->IASetIndexBuffer(mesh->indexBuffer, DXGI_FORMAT_R16_UINT, 0);
 
-	// Set primitive topology
-	Engine::deviceContext->IASetPrimitiveTopology(D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST);
-	Engine::deviceContext->PSSetConstantBuffers(1, 1, &texture->materialConstantBuffer);
+	Engine::deviceContext->PSSetConstantBuffers(1, 1, &material->materialConstantBuffer);
+
 	context->PSSetShaderResources(0, 1, &texture->textureResourceView);
 	context->PSSetSamplers(0, 1, &texture->samplerLinear);
+	
 	context->DrawIndexed(6, 0, 0);
 }
 ```
