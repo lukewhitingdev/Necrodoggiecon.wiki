@@ -130,3 +130,27 @@ CEntity* entity = Engine::CreateEntity();
 CComponent* component = entity->AddComponent<CComponent>();
 entity->RemoveComponent(component);
 ```
+
+## UI Functionality
+### Description
+All components come with functionality for being projected in screen space instead of world space.<br>
+To enable screen space projection, set "ui" variable to true;
+
+### Example
+```c++
+text2 = AddComponent<CTextRenderComponent>();
+text2->SetPosition(-625, -326, 0);
+text2->SetAnchor(XMFLOAT2(0, 1));
+text2->ui = true;
+```
+
+## SetAnchor (UI ONLY)
+### Description
+Sets the region of the screen a UI element will be "anchored" to.<br>
+{0,0} - top left, {1,1} - bottom right.<br>
+Used for making UI elements stick to the edge of the screen when the window is resized.
+
+### Example
+```c++
+text2->SetAnchor(XMFLOAT2(0, 1));
+```
