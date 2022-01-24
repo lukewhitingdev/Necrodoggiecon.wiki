@@ -14,28 +14,54 @@ sprite->SetRenderRect(XMUINT2(16, 16));
 sprite->SetSpriteSize(XMUINT2(64, 64));
 sprite->ui = true;
 ```
-## LoadTexture(...)
+
+## LoadTexture()
 ### Description
 Loads the texture from a file. MUST use the .dds file type.
 
-## SetRenderRect(...)
+### Example
+```c++
+sprite->LoadTexture("Resources\\cursorSS.dds");
+```
+
+## SetRenderRect()
 ### Description
 Used to resize the portion of the texture you want to display on the sprite in pixels.<br>
 Use to set the size of a selection of a sprite sheet.
 
-## SetTextureOffset(...)
+### Example
+```c++
+sprite->SetRenderRect(XMUINT2(16, 16));
+```
+
+## SetTextureOffset()
 ### Description
 The offset in pixels of where the sprite should start rendering in the texture.<br>
 Use this for selecting a section of a sprite sheet.<br>
 By default set to 0,0.
 
-## SetSpriteSize(...)
+### Example
+```c++
+sprite->SetTextureOffset(XMFLOAT2(16, 32));
+```
+
+## SetSpriteSize()
 ### Description
 The size of the ingame sprite in pixels.<br>
 Set automatically on texture load.
 
+### Example
+```c++
+sprite->SetSpriteSize(XMUINT2(64, 64));
+```
+
 ## SetTint(...)
 ### Description
+
+### Example
+```c++
+sprite->SetTint(XMFLOAT4(1,0,1,1));
+```
 
 # CTextRenderComponent
 
