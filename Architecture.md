@@ -112,7 +112,8 @@ void CSpriteComponent::Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& pare
 
 ## AddComponent
 ### Description
-Adds a component of type specified to an entity.
+Adds a component of type specified to an entity.<br>
+This should be called inside the constructor of the parent entity.
 
 ### Examples
 ```c++
