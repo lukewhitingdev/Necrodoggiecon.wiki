@@ -16,10 +16,10 @@ sprite->ui = true;
 ```
 ## LoadTexture(...)
 ### Description
-Loads the texture from a file. MUST use the .dds file type
+Loads the texture from a file. MUST use the .dds file type.
 
 ## SetRenderRect(...)
 ### Description
-Used to resize the portion of the texture you want to display on the sprite in pixels
-Use to set the size of a selection of a sprite sheet
+Used to resize the portion of the texture you want to display on the sprite in pixels.
+Use to set the size of a selection of a sprite sheet.
 
