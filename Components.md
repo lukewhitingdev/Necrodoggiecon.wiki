@@ -20,6 +20,6 @@ Loads the texture from a file. MUST use the .dds file type.
 
 ## SetRenderRect(...)
 ### Description
-Used to resize the portion of the texture you want to display on the sprite in pixels.
+Used to resize the portion of the texture you want to display on the sprite in pixels.<br>
 Use to set the size of a selection of a sprite sheet.
 
