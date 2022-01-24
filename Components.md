@@ -57,6 +57,9 @@ sprite->SetSpriteSize(XMUINT2(64, 64));
 
 ## SetTint(...)
 ### Description
+Tints the sprite away from it's original color
+Positive values adds color to the image.<br>
+Negative values subtract color from the sprite.
 
 ### Example
 ```c++
