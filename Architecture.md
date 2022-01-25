@@ -9,7 +9,7 @@ Top level engine class that has basic functions for interface with the game.
 Creates a entity to be updated in the engine. Can be created with any class that inherits from the CEntity base class.
 #### Example
 ```c++
-EntityClass* entity = Engine::CreateEntity<EntityClass>();
+MyEntityClass* entity = Engine::CreateEntity<MyEntityClass>();
 ```
 
 ### Destroy Entity
@@ -29,12 +29,12 @@ Entities exist within the world as they have a world position. They can also be 
 #pragma once
 #include "CEntity.h"
 
-class MyEntity : public CEntity
+class MyEntityClass : public CEntity
 {
 public:
-	MyEntity();
+	MyEntityClass();
 	virtual void Update(float deltaTime) override;
-	virtual ~MyEntity();
+	virtual ~MyEntityClass();
 };
 ```
 
@@ -45,7 +45,7 @@ To give a entity custom functionality code can be written in the update() virtua
 For Example to make a entity draw a sprite:
 ### Example Custom Behaviour
 ```c++
-MyEntity::MyEntity()
+MyEntityClass::MyEntityClass()
 {
 	sprite = AddComponent<CSpriteComponent>();
 	sprite->LoadTexture(L"Resources\\landscape.dds");
@@ -54,7 +54,7 @@ MyEntity::MyEntity()
 }
 ```
 ```c++
-void MyEntity::Update(float deltaTime)
+void MyEntityClass::Update(float deltaTime)
 {
     rotation += ((2 * rotDir) - 1) * deltaTime;
 }
@@ -140,7 +140,7 @@ This should be called inside the constructor of the parent entity.
 
 ### Examples
 ```c++
-MyEntity::MyEntity()
+MyEntityClass::MyEntityClass()
 {
 	sprite = AddComponent<CSpriteComponent>();
 }
@@ -157,7 +157,7 @@ Removes a component from an entity.
 
 ### Examples
 ```c++
-MyEntity::MyEntity()
+MyEntityClass::MyEntityClass()
 {
 	sprite = AddComponent<CSpriteComponent>();
         RemoveComponent(sprite);
