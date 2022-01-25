@@ -140,7 +140,7 @@ This should be called inside the constructor of the parent entity.
 
 ### Examples
 ```c++
-MyClass::MyClass()
+MyEntity::MyEntity()
 {
 	sprite = AddComponent<CSpriteComponent>();
 }
@@ -157,7 +157,7 @@ Removes a component from an entity.
 
 ### Examples
 ```c++
-MyClass::MyClass()
+MyEntity::MyEntity()
 {
 	sprite = AddComponent<CSpriteComponent>();
         RemoveComponent(sprite);
