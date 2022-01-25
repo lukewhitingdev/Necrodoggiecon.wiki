@@ -97,15 +97,15 @@ Below is checking if the key S is being pressed
     IsKeyPressed(Inputs::InputManager::S))
 
 
-# IsKeyPressedDown
+# IsKeyHeldDown
 
 ## Description
-This works the same as IsKeyPressed however this also works on non character keys
+This works the same as IsKeyHeldDown however this also works on non character keys
 
 Below is checking if the key F1 is being pressed
 ### Example
 
-    IsKeyPressedDown(Inputs::InputManager::F1))
+    IsKeyHeldDown(Inputs::InputManager::F1))
 
 
 
