@@ -88,6 +88,9 @@ public:
 When you create a new class that inherits from CComponent, you MUST override the Update AND Draw functions.<br>
 This is because the CEntity Update and Draw are both pure virtual.
 
+By default, shouldDraw variable is set to FALSE and a new component will not draw.<br>
+Set shouldDraw to TRUE to enable Draw function.
+
 ### Example Custom Behaviour
 ```c++
 // (Inside base class)
