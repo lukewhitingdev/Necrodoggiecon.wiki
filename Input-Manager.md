@@ -9,6 +9,7 @@ Below is a example of using the system in order to move the player to the right
 		dynamic_cast<IInputable*>(GetCharacter())->PressedHorizontal(1, deltaTime);
 
 
+
 # Keys 
 
 ## Description
