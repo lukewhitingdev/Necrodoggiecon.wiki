@@ -29,12 +29,12 @@ Entities exist within the world as they have a world position. They can also be 
 #pragma once
 #include "CEntity.h"
 
-class MyClass : public CEntity
+class MyEntity : public CEntity
 {
 public:
-	MyClass();
+	MyEntity();
 	virtual void Update(float deltaTime) override;
-	virtual ~MyClass();
+	virtual ~MyEntity();
 };
 ```
 
@@ -45,7 +45,7 @@ To give a entity custom functionality code can be written in the update() virtua
 For Example to make a entity draw a sprite:
 ### Example Custom Behaviour
 ```c++
-GameEntity::TestClass()
+MyEntity::MyEntity()
 {
 	sprite = AddComponent<CSpriteComponent>();
 	sprite->LoadTexture(L"Resources\\landscape.dds");
@@ -54,7 +54,7 @@ GameEntity::TestClass()
 }
 ```
 ```c++
-void GameEntity::Update(float deltaTime)
+void MyEntity::Update(float deltaTime)
 {
     rotation += ((2 * rotDir) - 1) * deltaTime;
 }
