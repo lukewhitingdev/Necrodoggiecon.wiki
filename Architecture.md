@@ -25,7 +25,7 @@ Engine::DestroyEntity(entity);
 ### Description
 Entities exist within the world as they have a world position. They can also be occupied by CComponents which can have varied functionality depending on the component.
 
-### Basic Instanciation
+### Basic Instantiation
 ```c++
 #pragma once
 #include "Engine.h"
@@ -72,7 +72,7 @@ Example Components Include:
 * Collision Component
 * Camera Component
 
-### Basic Instanciation
+### Basic Instantiation
 ```c++
 #pragma once
 #include "CComponent.h"
