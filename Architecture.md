@@ -141,7 +141,7 @@ void CSpriteComponent::Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& pare
 Adds a component of type specified to an entity.<br>
 This should be called inside the constructor of the parent entity.
 
-### Examples
+### Example
 ```c++
 MyEntityClass::MyEntityClass()
 {
@@ -153,7 +153,7 @@ MyEntityClass::MyEntityClass()
 ### Description
 Removes a component from an entity.
 
-### Examples
+### Example
 ```c++
 MyEntityClass::MyEntityClass()
 {
