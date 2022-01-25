@@ -25,10 +25,23 @@ Engine::DestroyEntity(entity);
 ### Description
 Entities exist within the world as they have a world position. They can also be occupied by CComponents which can have varied functionality depending on the component.
 
-### Example Instanciation
+### Basic Instanciation
 ```c++
-class GameEntity : public CEntity {}
+#pragma once
+#include "Engine.h"
+#include "CEntity.h"
+
+class MyClass : public CEntity
+{
+public:
+	MyClass();
+	virtual void Update(float deltaTime) override;
+	virtual ~MyClass();
+};
 ```
+
+When you create a new class that inherits from CEntity, you MUST override the Update function.<br>
+This is because the CEntity Update is pure virtual.
 
 To give a entity custom functionality code can be written in the update() virtual function of the child class. <br>
 For Example to make a entity draw a sprite:
@@ -48,9 +61,6 @@ void GameEntity::Update(float deltaTime)
     rotation += ((2 * rotDir) - 1) * deltaTime;
 }
 ```
-### Note
-When you create a new class that inherits from CEntity, you MUST override the Update function.<br>
-This is because the CEntity Update is pure virtual.
 
 # CComponents
 ### Description
@@ -62,14 +72,26 @@ Example Components Include:
 * Collision Component
 * Camera Component
 
-### Example Instanciation
+### Basic Instanciation
 ```c++
-class CSpriteComponent : public CComponent {}
+#pragma once
+#include "CComponent.h"
+
+class MyComponent : public CComponent
+{
+public:
+	MyComponent();
+	virtual void Update(float deltaTime) override;
+	virtual void Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& parentMat, ConstantBuffer cb, ID3D11Buffer* constantBuffer) override;
+	virtual ~MyComponent();
+};
 ```
+
+When you create a new class that inherits from CComponent, you MUST override the Update AND Draw functions.<br>
+This is because the CEntity Update and Draw are both pure virtual.
 
 ### Example Custom Behaviour
 ```c++
-
 // (Inside base class)
 virtual void Draw(struct ID3D11DeviceContext* context, const XMFLOAT4X4& parentMat, ConstantBuffer cb, ID3D11Buffer* constantBuffer) = 0;
 
@@ -112,10 +134,6 @@ void CSpriteComponent::Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& pare
 	context->DrawIndexed(6, 0, 0);
 }
 ```
-
-### Note
-When you create a new class that inherits from CComponent, you MUST override the Update AND Draw functions.<br>
-This is because the CEntity Update and Draw are both pure virtual.
 
 ## AddComponent
 ### Description
