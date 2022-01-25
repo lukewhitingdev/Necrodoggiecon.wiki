@@ -75,13 +75,13 @@ Example Components Include:
 #pragma once
 #include "CComponent.h"
 
-class MyComponent : public CComponent
+class MyComponentClass : public CComponent
 {
 public:
-	MyComponent();
+	MyComponentClass();
 	virtual void Update(float deltaTime) override;
 	virtual void Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& parentMat, ConstantBuffer cb, ID3D11Buffer* constantBuffer) override;
-	virtual ~MyComponent();
+	virtual ~MyComponentClass();
 };
 ```
 
