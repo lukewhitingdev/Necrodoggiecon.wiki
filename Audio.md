@@ -4,19 +4,17 @@ To fix this copy the FMOD.dll library file from Dependencies/FMOD/lib/x64/ into 
 
 # Load Audio
 ### Description
-Loads audio from a directory supplied in the arguments. Can also specify whether the audio should loop in the arguments aswell. <br>
-**NOTE:**
-Looping audio has to be defined on load and cannot be changed at runtime.
+Loads audio from a directory supplied in the arguments.
 
 ### Example
 ```c++
-audioController->LoadAudio(L"C:/Directory/To/Wav/File.wav", "audioID", false);
+audioController->LoadAudio("Path/To/File");
 ```
 ### Returns
-HRESULT **S_OK** on success <br>
-Dynamic HRESULT on failure.
+**CAudio*** on success <br>
+**nullptr** on failure
 
-# Start Audio
+# Play Audio
 ### Description
 Starts a specified audio that has been loaded previously. <br>
 **NOTE:**
@@ -24,12 +22,12 @@ Trying to start a audio that does not exist will print an error to the console.
 
 ### Example
 ```c++
-audioController->PlayAudio("audioID");
+audioController->PlayAudio("Path/To/File");
 ```
 
 ### Returns
-HRESULT **S_OK** on success <br> 
-HRESULT **CRYPT_E_NOT_FOUND** on failure to find specified audio.
+**true** on success <br>
+**false** on failure
 
 # Stop Audio
 ### Description
@@ -43,9 +41,8 @@ audioController->StopAudio("audioID");
 ```
 
 ### Returns
-HRESULT **S_OK** on success<br>
-HRESULT **CRYPT_E_NOT_FOUND** on failure to find specified audio<br>
-HRESULT **S_FALSE** when trying to stop a audio that is not playing.
+**true** on success <br>
+**false** on failure
 
 # Destroy Audio
 ### Description
@@ -57,5 +54,41 @@ audioController->DestroyAudio("audioID");
 ```
 
 ### Returns
-HRESULT **S_OK** on success<br>
-HRESULT **CRYPT_E_NOT_FOUND** on failure to find specified audio<br>
+**true** on success <br>
+**false** on failure
+
+# Add Emitter
+### Description
+Adds an audio emitter to be tracked by the audio system and attenuated. <br>
+
+### Example
+```c++
+audioController->AddEmitter(new CEmitter());
+```
+
+# Remove Emitter
+### Description
+Removes an audio emitter from being tracked by the audio system and attenuated. <br>
+
+### Example
+```c++
+audioController->RemoveEmitter(emitter);
+```
+
+# Get All Emitters Within Range
+### Description
+Gets all emitters within a specified range. <br>
+
+### Example
+```c++
+audioController->GetAllEmittersWithinRange(emitter);
+```
+
+# Update
+### Description
+Updates the attenuation of all emitters in range and updates the FMOD System <br>
+
+### Example
+```c++
+audioController->Update(Vector3(listenerPosition), deltaTime);
+```
