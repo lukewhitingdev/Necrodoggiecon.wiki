@@ -145,7 +145,7 @@ MyClass::MyClass()
 	sprite = AddComponent<CSpriteComponent>();
 }
 ```
-#### OR
+Or
 ```c++
 CEntity* entity = Engine::CreateEntity<CEntity>();
 entity->AddComponent<CComponent>();
@@ -163,7 +163,7 @@ MyClass::MyClass()
         RemoveComponent(sprite);
 }
 ```
-#### OR
+Or
 ```c++
 CEntity* entity = Engine::CreateEntity<CEntity>();
 CComponent* component = entity->AddComponent<CComponent>();
