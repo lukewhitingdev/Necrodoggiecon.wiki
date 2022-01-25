@@ -159,3 +159,53 @@ If 16 characters across, put 16.
 ```c++
 text->SetSpriteSheetColumnsCount(16);
 ```
+
+# CAudioEmitterComponent
+
+## Description
+Emits a sound from the entities position.
+
+## Include
+#include "CAudioEmitterComponent.h"
+
+## Example
+```c++
+CAudioEmitterComponent* audioEmitter = AddComponent<CAudioEmitterComponent>();
+audioEmitter->Load("Path/To/Audio");	// Load audio.	
+audioEmitter->SetRange(1000);		// Set range that the sound can be heard from.
+audioEmitter->Play();			// Play the loaded audio.
+audioEmitter->Stop();			// Stop the loaded audio if playing.
+```
+
+## Load
+### Description
+Loads the specified audio. <br>
+**Supported file types**: .flac, .mp3, .wav, .ogg, .raw, .mp4.
+### Example
+```c++
+audioEmitter->Load("Path/To/Audio");
+```
+
+## Set Range
+### Description
+Sets the range that the audio can be heard from.
+### Example
+```c++
+audioEmitter->SetRange(1000);
+```
+
+## Play
+### Description
+Plays a loaded audio. Requires a audio to be loaded previously.
+### Example
+```c++
+audioEmitter->Play();
+```
+
+## Stop
+### Description
+Stops a loaded audio. Requires a audio to be playing previously.
+### Example
+```c++
+audioEmitter->Stop();
+```
