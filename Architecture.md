@@ -48,6 +48,9 @@ void GameEntity::Update(float deltaTime)
     rotation += ((2 * rotDir) - 1) * deltaTime;
 }
 ```
+### Note
+When you create a new class that inherits from CEntity, you MUST override the Update function.<br>
+This is because the CEntity Update is pure virtual.
 
 # CComponents
 ### Description
@@ -109,6 +112,10 @@ void CSpriteComponent::Draw(ID3D11DeviceContext* context, const XMFLOAT4X4& pare
 	context->DrawIndexed(6, 0, 0);
 }
 ```
+
+### Note
+When you create a new class that inherits from CComponent, you MUST override the Update AND Draw functions.<br>
+This is because the CEntity Update and Draw are both pure virtual.
 
 ## AddComponent
 ### Description
