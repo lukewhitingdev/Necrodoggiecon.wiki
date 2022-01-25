@@ -121,3 +121,32 @@ Just look at justification in MS Word.
 ```c++
 text->SetJustification(TextJustification::Center);
 ```
+
+## SetCharacterSize
+### Description
+Sets how big in pixels the characters are from the sprite sheet.<br>
+Simular to SetRenderRect of CSpriteComponent.
+
+### Example
+```c++
+text->SetCharacterSize(XMUINT2(7, 7));
+```
+
+## SetCharacterDrawSize
+### Description
+Set the size of a character when drawn in pixels.
+
+### Example
+```c++
+text->SetCharacterDrawSize(XMUINT2(14, 14));
+```
+
+## SetSpriteSheetColumnsCount
+### Description
+Set how many columns are in the font sprite sheet.<br>
+If 16 characters across, put 16.
+
+### Example
+```c++
+text->SetSpriteSheetColumnsCount(16);
+```
