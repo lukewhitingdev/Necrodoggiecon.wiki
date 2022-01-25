@@ -1,7 +1,8 @@
 # CSpriteComponent
 
 ## Description
-Creates a render sprite of a specific texture with functionality for sampling sprite-sheets and texture tiling.
+Creates a render sprite of a specific texture with functionality for sampling sprite-sheets and texture tiling.<br>
+Contains a mesh, texture and material for rendering.
 
 ## Include
 #include "CSpriteComponent.h"
