@@ -140,15 +140,15 @@ This should be called inside the constructor of the parent entity.
 
 ### Examples
 ```c++
-CEntity* entity = Engine::CreateEntity<CEntity>();
-entity->AddComponent<CComponent>();
-```
-#### OR
-```c++
 MyClass::MyClass()
 {
 	sprite = AddComponent<CSpriteComponent>();
 }
+```
+#### OR
+```c++
+CEntity* entity = Engine::CreateEntity<CEntity>();
+entity->AddComponent<CComponent>();
 ```
 
 ## RemoveComponent
@@ -157,17 +157,17 @@ Removes a component from an entity.
 
 ### Examples
 ```c++
-CEntity* entity = Engine::CreateEntity<CEntity>();
-CComponent* component = entity->AddComponent<CComponent>();
-entity->RemoveComponent(component);
-```
-#### OR
-```c++
 MyClass::MyClass()
 {
 	sprite = AddComponent<CSpriteComponent>();
         RemoveComponent(sprite);
 }
+```
+#### OR
+```c++
+CEntity* entity = Engine::CreateEntity<CEntity>();
+CComponent* component = entity->AddComponent<CComponent>();
+entity->RemoveComponent(component);
 ```
 
 ## UI Functionality
