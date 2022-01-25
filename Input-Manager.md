@@ -85,29 +85,48 @@ This sets each of the mouse inputs to its async key in a switch statement
 
       (GetAsyncKeyState(SetMouse(mouse)) & 0x8000)
 
+
 # IsKeyPressed
 
 ## Description
+This cheeks if the key is being pressed if it is being pressed then the async key is return alone with setting the keyboardKeyStates to true as it is now on.
 
+Below is checking if the key S is being pressed
 ### Example
+
+    IsKeyPressed(Inputs::InputManager::S))
 
 
 # IsKeyPressedDown
 
 ## Description
+This works the same as IsKeyPressed however this also works on non character keys
 
+Below is checking if the key F1 is being pressed
 ### Example
+
+    IsKeyPressedDown(Inputs::InputManager::F1))
+
 
 
 # IsKeyReleased
 
 ## Description
+This works the opposite to IsKeyPressed instead of seeing if the button is pressed down it sees if it not being pressed down
 
+Below is checking if the key A is not currently pressed
 ### Example
+
+    IsKeyReleased(Inputs::InputManager::A))
+
 
 
 # IsMouseButtonPressed
 
 ## Description
+This cheeks if the mouse button is being pressed if it is being pressed then the async key is return alone with setting the mouseKeyStates to true as it is now on.
 
+Below is checking if the left mouse button is being pressed
 ### Example
+
+    IsMouseButtonPressed(Inputs::InputManager::LButton))
