@@ -28,7 +28,6 @@ Entities exist within the world as they have a world position. They can also be 
 ### Basic Instantiation
 ```c++
 #pragma once
-#include "Engine.h"
 #include "CEntity.h"
 
 class MyClass : public CEntity
