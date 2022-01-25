@@ -25,6 +25,15 @@ Loads the texture from a file. MUST use the .dds file type.
 sprite->LoadTexture("Resources\\cursorSS.dds");
 ```
 
+## LoadTextureWIC
+### Description
+Loads the texture from a file. MUST use BMP, JPEG, PNG, TIFF, GIF, or HD Photo file types
+
+### Example
+```c++
+sprite->LoadTextureWIC("Resources\\guy.png");
+```
+
 ## SetRenderRect
 ### Description
 Used to resize the portion of the texture you want to display on the sprite in pixels.<br>
