@@ -20,7 +20,7 @@ Destroys an entity that is present in the engine.
 Engine::DestroyEntity(entity);
 ```
 
-<br> <br>
+<br>
 # CEntity
 ### Description
 Entities exist within the world as they have a world position. They can also be occupied by CComponents which can have varied functionality depending on the component.
