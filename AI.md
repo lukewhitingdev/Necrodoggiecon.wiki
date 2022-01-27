@@ -74,3 +74,91 @@ Sets the height in pixels for the bounding box when checking for collisions. Def
 ```c++
 SetHeight(64.0f);
 ```
+
+## Movement(float deltaTime)
+### Description
+Calculate the movement for the AI using acceleration, force, mass and velocity.
+### Example
+```c++
+Movement(deltaTime);
+```
+
+## CollisionAvoidance
+### Description
+Finds the closest obstacle and calculates the vector to avoid it.
+### Example
+```c++
+CollisionAvoidance();
+```
+
+## CanSee(float posOfObject)
+### Description
+Determines whether the passed in position is in view and returns true/false.
+### Example
+```c++
+CanSee(player->GetPosition());
+```
+
+## SetPatrolNodes(std::vector<PatrolNode*> nodes, std::vector<CTile*> waypoints)
+### Description
+Initialize the patrol nodes and waypoints using the vectors passed in.
+### Example
+```c++
+SetPatrolNodes(patrolPoints, tiles);
+```
+
+## FindClosestPatrolNode()
+### Description
+Finds the closest patrol node to the AI.
+### Example
+```c++
+currentPatrolNode = FindClosestPatrolNode();
+```
+
+## StateMachine(float deltaTime)
+### Description
+Calls the relevant function based on the current state of the AI.
+### Example
+```c++
+StateMachine(deltaTime);
+```
+
+## Patrolling()
+### Description
+Moves the direction of the character towards the next point in the path to the current patrol point.
+### Example
+```c++
+Patrolling();
+```
+
+## SearchForPlayer()
+### Description
+Spin on the spot trying to find the player.
+### Example
+```c++
+SearchForPlayer();
+```
+
+## ChasePlayer(testCharacter* player)
+### Description
+Seek towards the player and if it gets close then clart it. To be overriden by the melee and ranged AIs in the future.
+### Example
+```c++
+ChasePlayer(playerToChase);
+```
+
+## AttackPlayer(testCharacter* player)
+### Description
+Destroys the player off the face of this virtual plane and then go back to pathfinding.
+### Example
+```c++
+AttackPlayer(player);
+```
+
+## Seek(Vector3 TargetPos)
+### Description
+Returns the velocity change needed to reach the target position.
+### Example
+```c++
+Seek(player->GetPosition());
+```
