@@ -1,5 +1,5 @@
 # Description
-Artificial Intelligence.
+Base AI Character
 
 # AIController
 
@@ -161,4 +161,44 @@ Returns the velocity change needed to reach the target position.
 ### Example
 ```c++
 Seek(player->GetPosition());
+```
+
+## SetPath(WaypointNode* goalWaypoint)
+### Description
+Sets the path between the closest waypoint to the AI and the closest waypoint to the waypoint node passed in.
+### Example
+```c++
+SetPath(currentPatrolNode->closestWaypoint);
+```
+
+## CalculatePath(WaypointNode* start, WaypointNode* goal)
+### Description
+A* algorithm to find the list of waypoints to get from the start node to the target node.
+### Example
+```c++
+CalculatePath(closestWaypoint, goalWaypoint);
+```
+
+## CalculateCost(WaypointNode * from, WaypointNode* to)
+### Description
+Calculate the manhatten distance between two points. Returns a float value.
+### Example
+```c++
+current->gCost = CalculateCost(current, start);
+```
+
+## ResetNodes()
+### Description
+Reset the nodes g and h cost to be a large number.
+### Example
+```c++
+ResetNodes();
+```
+
+## DeleteNodes()
+### Description
+Clear all the nodes.
+### Example
+```c++
+DeleteNodes();
 ```
