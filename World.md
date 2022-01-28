@@ -1,10 +1,12 @@
 
-
+```c++
+SetRotationSpeed(0.05f);
+```
 ## LoadWorld
 
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
-| void LoadWorld | int | Determines which level to load from file.|
+| Function Name| Parameters  | Parameter Usage| Example |
+| :---         |    :----:   |          ---: |   ---: |
+| void LoadWorld | int | Determines which level to load from file.|```c++ CWorld::LoadWorld(0);``` |
 
 This function handles the file loading, reading in the file Index provided.
 Once loaded, will automatically Build the navigation Grid.
