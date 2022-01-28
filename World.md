@@ -39,7 +39,7 @@ std::vector<CTile*> unWalkableList = GetAllObstacleTiles();
 
 
 
-##IndexToGrid
+## IndexToGrid
 ### Description
 Converts and returns the provided Index to the equivalent Grid Position.
 ### Example
@@ -48,7 +48,7 @@ Vector3 pos = IndexToGrid(10);
 ```
 
 
-##GridToIndex
+## GridToIndex
 ### Description
 Converts and returns the provided Grid Position to the index equivalent.
 ### Example
@@ -57,7 +57,7 @@ int index = GridToIndex(Vector3(1,2,0));
 ```
 
 
-##BuildNavigationGrid
+## BuildNavigationGrid
 ### Description
 Rebuilds the current Navigation grid for the AI.
 ### Example
