@@ -1,4 +1,4 @@
-#CTile
+
 Inherits from CEntity
 
 ## ChangeTileID
