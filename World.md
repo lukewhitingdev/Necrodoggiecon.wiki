@@ -5,11 +5,8 @@ SetRotationSpeed(0.05f);
 ## LoadWorld
 
 | Function Name| Parameters  | Parameter Usage| Example |
-| :---         |    :----:   |          ---: |   ---: |
-| void LoadWorld | int | Determines which level to load from file.|
-```c++ 
-CWorld::LoadWorld(0);``` 
-|
+| :---         |    :----:   |          ---: |   :--- |
+| void LoadWorld | int | Determines which level to load from file.| CWorld::LoadWorld(0);|
 
 This function handles the file loading, reading in the file Index provided.
 Once loaded, will automatically Build the navigation Grid.
@@ -17,7 +14,7 @@ Once loaded, will automatically Build the navigation Grid.
 ## GetTileByID
 
 | Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
+| :---         |    :----:   |          :--- |
 | CTile* GetTileByID| int | Determines which tile to retrieve from the grid. This is in array index format|
 
 This function returns the Tile by the index provided. This is commonly used by the AI system.
