@@ -1,65 +1,69 @@
 
-```c++
-SetRotationSpeed(0.05f);
-```
+
 ## LoadWorld
-
-| Function Name| Parameters  | Parameter Usage| Example |
-| :---         |    :----:   |          ---: |   :--- |
-| void LoadWorld | int | Determines which level to load from file.| CWorld::LoadWorld(0);|
-
+### Description
 This function handles the file loading, reading in the file Index provided.
 Once loaded, will automatically Build the navigation Grid.
+### Example
+```c++
+CWorld::LoadWorld(0);
+```
+
+
 
 ## GetTileByID
-
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          :--- |
-| CTile* GetTileByID| int | Determines which tile to retrieve from the grid. This is in array index format|
-
+### Description
 This function returns the Tile by the index provided. This is commonly used by the AI system.
+### Example
+```c++
+CTile* tile = GetTileByID(50);
+```
+
 
 ## GetAllWalkableTiles
-
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
-| std::vector<CTile*> GetAllWalkableTiles| None | None |
-
+### Description
 Returns all tiles that can be walked on.
+### Example
+```c++
+std::vector<CTile*> walkableList = GetAllWalkableTiles();
+```
+
 
 ## GetAllObstacleTiles
-
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
-| std::vector<CTile*> GetAllWalkableTiles| None | None |
-
+### Description
 Returns all tiles that can not be walked on.
+### Example
+```c++
+std::vector<CTile*> unWalkableList = GetAllObstacleTiles();
+```
+
+
 
 ##IndexToGrid
-
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
-| Vector3 IndexToGrid| int| Index determines position in grid array |
-
+### Description
 Converts and returns the provided Index to the equivalent Grid Position.
+### Example
+```c++
+Vector3 pos = IndexToGrid(10);
+```
 
-##IndexToGrid
 
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
-| int IndexToGrid| Vector3| Position determines location in grid space |
-
+##GridToIndex
+### Description
 Converts and returns the provided Grid Position to the index equivalent.
+### Example
+```c++
+int index = GridToIndex(Vector3(1,2,0));
+```
+
 
 ##BuildNavigationGrid
-
-| Function Name| Parameters  | Parameter Usage|
-| :---         |    :----:   |          ---: |
-| void BuildNavigationGrid| None |  None|
-
+### Description
 Rebuilds the current Navigation grid for the AI.
-
-
+### Example
+```c++
+BuildNavigationGrid();
+```
 
 
 
